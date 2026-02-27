@@ -1,0 +1,266 @@
+{
+  "hero": {
+    "badge": "About Me",
+    "badgeStyle": {
+      "bgColor": "bg-primary-100",
+      "textColor": "text-primary-700",
+      "borderColor": "border-primary-200"
+    },
+    "title": "Mrs. Abdul Rehman",
+    "titleStyle": {
+      "fontSize": "text-4xl lg:text-5xl",
+      "fontWeight": "font-bold",
+      "textColor": "text-primary-900"
+    },
+    "titleHighlight": "Family Physician & Lady Hakeem",
+    "titleHighlightStyle": {
+      "textColor": "text-primary-600",
+      "fontWeight": "font-semibold"
+    },
+    "description": "I am a family physician and Lady Hakeem, and I have been serving in the field of traditional medicine for the past 23 years. In 2003, I founded Madni Shifa Khana, where we continue to provide trusted treatment for women, children, and general patients. .",
+    "descriptionStyle": {
+      "fontSize": "text-lg",
+      "textColor": "text-primary-700",
+      "lineHeight": "leading-relaxed"
+    }
+  },
+  "stats": [
+    {
+      "label": "Years of Experience",
+      "value": "23+",
+      "labelStyle": { "textColor": "text-primary-600", "fontSize": "text-sm" },
+      "valueStyle": {
+        "fontSize": "text-3xl lg:text-4xl",
+        "fontWeight": "font-bold",
+        "textColor": "text-primary-900"
+      }
+    },
+    {
+      "label": "Patients Treated",
+      "value": "5,000+",
+      "labelStyle": { "textColor": "text-primary-600", "fontSize": "text-sm" },
+      "valueStyle": {
+        "fontSize": "text-3xl lg:text-4xl",
+        "fontWeight": "font-bold",
+        "textColor": "text-primary-900"
+      }
+    },
+    {
+      "label": "Founded",
+      "value": "2003",
+      "labelStyle": { "textColor": "text-primary-600", "fontSize": "text-sm" },
+      "valueStyle": {
+        "fontSize": "text-3xl lg:text-4xl",
+        "fontWeight": "font-bold",
+        "textColor": "text-primary-900"
+      }
+    }
+  ],
+  "story": {
+    "title": "My Journey",
+    "titleStyle": {
+      "fontSize": "text-3xl lg:text-4xl",
+      "fontWeight": "font-bold",
+      "textColor": "text-primary-900"
+    },
+    "paragraphs": [
+      "My name is Mrs. Abdul Rehman. I am a family physician and Lady Hakeem, and I have been serving in the field of traditional medicine for the past 23 years.",
+      "I completed a formal four-year course in Eastern medicine and further enhanced my knowledge and skills under the guidance and experience of my respected father, Hakeem Irshad-ul-Haq (Late).",
+      "In 2003, I founded Madni Shifa Khana, where we continue to provide trusted treatment for women, children, and general patients.",
+      "My aim is to offer every patient personal attention, sincerity, and simple yet effective treatment, along with complete guidance, so they can live a healthy and peaceful life."
+    ],
+    "paragraphStyle": {
+      "fontSize": "text-base lg:text-lg",
+      "textColor": "text-primary-700",
+      "lineHeight": "leading-relaxed",
+      "marginBottom": "mb-6"
+    },
+    "features": [
+      "Personal attention to every patient",
+      "Sincerity and care",
+      "Simple and effective herbal treatments",
+      "Complete guidance for a healthy life"
+    ],
+    "featureStyle": {
+      "bgColor": "bg-primary-50",
+      "borderColor": "border-primary-200",
+      "textColor": "text-primary-700",
+      "padding": "p-4",
+      "borderRadius": "rounded-lg",
+      "icon": "check-circle"
+    }
+  },
+  "values": {
+    "title": "Our Core Values",
+    "titleStyle": {
+      "fontSize": "text-3xl lg:text-4xl",
+      "fontWeight": "font-bold",
+      "textColor": "text-primary-900"
+    },
+    "description": "These principles guide everything we do and shape how we serve our customers.",
+    "descriptionStyle": {
+      "fontSize": "text-lg",
+      "textColor": "text-primary-700"
+    },
+    "items": [
+      {
+        "title": "Quality First",
+        "description": "We never compromise on the quality of our products and services.",
+        "cardStyle": {
+          "bgColor": "bg-white",
+          "borderColor": "border-primary-200",
+          "boxShadow": "shadow-md",
+          "borderRadius": "rounded-xl",
+          "padding": "p-6",
+          "hoverEffect": "hover:shadow-lg hover:border-primary-300"
+        },
+        "titleStyle": {
+          "fontSize": "text-lg",
+          "fontWeight": "font-semibold",
+          "textColor": "text-primary-900"
+        },
+        "descriptionStyle": {
+          "fontSize": "text-base",
+          "textColor": "text-primary-700",
+          "marginTop": "mt-2"
+        }
+      },
+      {
+        "title": "Customer Care",
+        "description": "Your satisfaction is our top priority, always.",
+        "cardStyle": {
+          "bgColor": "bg-white",
+          "borderColor": "border-primary-200",
+          "boxShadow": "shadow-md",
+          "borderRadius": "rounded-xl",
+          "padding": "p-6",
+          "hoverEffect": "hover:shadow-lg hover:border-primary-300"
+        },
+        "titleStyle": {
+          "fontSize": "text-lg",
+          "fontWeight": "font-semibold",
+          "textColor": "text-primary-900"
+        },
+        "descriptionStyle": {
+          "fontSize": "text-base",
+          "textColor": "text-primary-700",
+          "marginTop": "mt-2"
+        }
+      },
+      {
+        "title": "Excellence",
+        "description": "We strive for excellence in everything we do.",
+        "cardStyle": {
+          "bgColor": "bg-white",
+          "borderColor": "border-primary-200",
+          "boxShadow": "shadow-md",
+          "borderRadius": "rounded-xl",
+          "padding": "p-6",
+          "hoverEffect": "hover:shadow-lg hover:border-primary-300"
+        },
+        "titleStyle": {
+          "fontSize": "text-lg",
+          "fontWeight": "font-semibold",
+          "textColor": "text-primary-900"
+        },
+        "descriptionStyle": {
+          "fontSize": "text-base",
+          "textColor": "text-primary-700",
+          "marginTop": "mt-2"
+        }
+      },
+      {
+        "title": "Community",
+        "description": "We're committed to serving and supporting our community.",
+        "cardStyle": {
+          "bgColor": "bg-white",
+          "borderColor": "border-primary-200",
+          "boxShadow": "shadow-md",
+          "borderRadius": "rounded-xl",
+          "padding": "p-6",
+          "hoverEffect": "hover:shadow-lg hover:border-primary-300"
+        },
+        "titleStyle": {
+          "fontSize": "text-lg",
+          "fontWeight": "font-semibold",
+          "textColor": "text-primary-900"
+        },
+        "descriptionStyle": {
+          "fontSize": "text-base",
+          "textColor": "text-primary-700",
+          "marginTop": "mt-2"
+        }
+      }
+    ]
+  },
+  "timeline": {
+    "title": "Our Journey",
+    "description": "Key milestones that have shaped Madani Shifa Khana into what it is today.",
+    "milestones": [
+      {
+        "year": "2001",
+        "event": "Madani Shifa Khana founded with a mission to provide natural herbal healing solutions"
+      },
+      {
+        "year": "2008",
+        "event": "Expanded to 5 cities and established treatment centers with certified practitioners"
+      },
+      {
+        "year": "2015",
+        "event": "Reached 3,000 satisfied patients and introduced specialized women's health program"
+      },
+      {
+        "year": "2020",
+        "event": "Launched online consultation and expanded nationwide with modern facilities"
+      },
+      {
+        "year": "2026",
+        "event": "Celebrating 25 years of excellence with 5,000+ happy patients and award recognition"
+      }
+    ]
+  },
+  "team": {
+    "title": "🌿 Our Branches",
+    "description": "Compassionate Herbal Care, Closer to You",
+    "members": [
+      {
+        "name": "Mrs.Amjad",
+        "role": "Bilal Dawakhana BWP",
+        "image": "/images/mrs.amad.jpeg"
+      },
+      {
+        "name": "Hakeem Irshad-ul-Haq",
+        "role": "Sirajia Dawakhana BWP",
+        "image": "/images/haeem.jpeg"
+      },
+      {
+        "name": "Mrs. Abdul Rehman",
+        "role": "Madni Shifa Khana SDK",
+        "image": "/images/mrs.rehman.jpeg"
+      }
+    ]
+  },
+  "cta": {
+    "title": "Ready to Experience Natural Healing?",
+    "titleStyle": {
+      "fontSize": "text-3xl lg:text-4xl",
+      "fontWeight": "font-bold",
+      "textColor": "text-white"
+    },
+    "description": "Join thousands of satisfied patients who have benefited from our traditional herbal treatments. Madani Shifa Khana offers safe, effective, and time-tested remedies for your health needs.",
+    "descriptionStyle": {
+      "fontSize": "text-lg",
+      "textColor": "text-white opacity-90"
+    },
+    "sectionStyle": {
+      "bgColor": "bg-gradient-to-r from-green-700 to-green-800",
+      "padding": "py-16 px-8",
+      "borderRadius": "rounded-2xl",
+      "textAlign": "text-center"
+    },
+    "buttons": {
+      "primary": "Schedule Consultation",
+      "secondary": "Learn More"
+    }
+  }
+}

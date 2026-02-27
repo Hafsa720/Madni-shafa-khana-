@@ -1,0 +1,87 @@
+{
+  "title": "🌿 ہماری شاخیں",
+  "description": "درد سے نزدیک ہمدردانہ جڑی بوٹیوں کی دیکھ بھال",
+  "locations": {
+    "all": "تمام",
+    "bahawalpur": "بہاولپور",
+    "sadiqabad": "صادق آباد"
+  },
+  "viewPractitioners": "حکماء دیکھیں",
+  "availablePractitioners": "دستیاب حکماء",
+  "genders": {
+    "all": "تمام",
+    "male": "مرد",
+    "female": "عورت"
+  },
+  "contactButton": "WhatsApp پر رابطہ کریں",
+  "branches": [
+    {
+      "id": "bwp-bilal",
+      "name": "بلال دواخانہ",
+      "nameEn": "Bilal Dawakhana",
+      "location": "بہاولپور",
+      "locationEn": "Bahawalpur"
+    },
+    {
+      "id": "bwp-sirajia",
+      "name": "سراجیہ دواخانہ",
+      "nameEn": "Sirajia Dawakhana",
+      "location": "بہاولپور",
+      "locationEn": "Bahawalpur"
+    },
+    {
+      "id": "sdk-madni",
+      "name": "مدنی شفاء خانہ",
+      "nameEn": "Madni Shifa Khana",
+      "location": "صادق آباد",
+      "locationEn": "Sadiqabad"
+    }
+  ],
+  "practitioners": [
+    {
+      "id": "mrs-amjad",
+      "name": "مسز امجد",
+      "nameEn": "Mrs. Amjad",
+      "title": "جڑی بوٹیوں کی مشیر",
+      "titleEn": "Herbal Consultant",
+      "gender": "عورت",
+      "genderEn": "Female"
+    },
+    {
+      "id": "hakeem-aziz",
+      "name": "حکیم عزیز الرحمن",
+      "nameEn": "Hakeem Aziz-ur-rehman",
+      "title": "سینئر جڑی بوٹیوں کا ماہر",
+      "titleEn": "Senior Herbalist",
+      "gender": "مرد",
+      "genderEn": "Male"
+    },
+    {
+      "id": "hakeem-attiq",
+      "name": "حکیم عتیق الرحمن",
+      "nameEn": "Hakeem Attiq-ur-rehman",
+      "title": "سینئر مشیر",
+      "titleEn": "Senior Consultant",
+      "gender": "مرد",
+      "genderEn": "Male"
+    },
+    {
+      "id": "mrs-abdul",
+      "name": "مسز عبدالرحمن",
+      "nameEn": "Mrs. Abdul Rehman",
+      "title": "جڑی بوٹیوں کا ماہر",
+      "titleEn": "Herbal Specialist",
+      "gender": "عورت",
+      "genderEn": "Female"
+    },
+    {
+      "id": "hakeem-zafar",
+      "name": "حکیم ظفر",
+      "nameEn": "Hakeem Zafar",
+      "title": "پرنسپل حکیم",
+      "titleEn": "Principal Hakim",
+      "gender": "مرد",
+      "genderEn": "Male"
+    }
+  ]
+}

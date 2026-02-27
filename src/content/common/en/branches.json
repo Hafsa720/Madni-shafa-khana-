@@ -1,0 +1,66 @@
+{
+  "title": "🌿 Our Branches",
+  "description": "Compassionate Herbal Care, Closer to You",
+  "locations": {
+    "all": "All",
+    "bahawalpur": "Bahawalpur",
+    "sadiqabad": "Sadiqabad"
+  },
+  "viewPractitioners": "View Practitioners",
+  "availablePractitioners": "Available Practitioners",
+  "genders": {
+    "all": "All",
+    "male": "Male",
+    "female": "Female"
+  },
+  "contactButton": "Contact on WhatsApp",
+  "branches": [
+    {
+      "id": "bwp-bilal",
+      "name": "Bilal Dawakhana",
+      "location": "Bahawalpur"
+    },
+    {
+      "id": "bwp-sirajia",
+      "name": "Sirajia Dawakhana",
+      "location": "Bahawalpur"
+    },
+    {
+      "id": "sdk-madni",
+      "name": "Madni Shifa Khana",
+      "location": "Sadiqabad"
+    }
+  ],
+  "practitioners": [
+    {
+      "id": "mrs-amjad",
+      "name": "Mrs. Amjad",
+      "title": "Herbal Consultant",
+      "gender": "Female"
+    },
+    {
+      "id": "hakeem-aziz",
+      "name": "Hakeem Aziz-ur-rehman",
+      "title": "Senior Herbalist",
+      "gender": "Male"
+    },
+    {
+      "id": "hakeem-attiq",
+      "name": "Hakeem Attiq-ur-rehman",
+      "title": "Senior Consultant",
+      "gender": "Male"
+    },
+    {
+      "id": "mrs-abdul",
+      "name": "Mrs. Abdul Rehman",
+      "title": "Herbal Specialist",
+      "gender": "Female"
+    },
+    {
+      "id": "hakeem-zafar",
+      "name": "Hakeem Zafar",
+      "title": "Principal Hakim",
+      "gender": "Male"
+    }
+  ]
+}

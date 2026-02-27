@@ -1,0 +1,266 @@
+{
+  "hero": {
+    "badge": "میرے بارے میں",
+    "badgeStyle": {
+      "bgColor": "bg-primary-100",
+      "textColor": "text-primary-700",
+      "borderColor": "border-primary-200"
+    },
+    "title": "مسز عبدالرحمن",
+    "titleStyle": {
+      "fontSize": "text-4xl lg:text-5xl",
+      "fontWeight": "font-bold",
+      "textColor": "text-primary-900"
+    },
+    "titleHighlight": "خانگی معالج اور لیڈی حکیم",
+    "titleHighlightStyle": {
+      "textColor": "text-primary-600",
+      "fontWeight": "font-semibold"
+    },
+    "description": "میں ایک خانگی معالج اور لیڈی حکیم ہوں، اور مجھے روایتی طب کے میدان میں 23 سال سے خدمت کرنے کا شرف حاصل ہے۔ میں نے مشرقی طب میں چار سال کا رسمی کورس مکمل کیا اور اپنے محترم والد، حکیم ارشاد الحق (رحمتہ اللہ) کی رہنمائی اور تجربہ کے تحت اپنی معلومات اور مہارتوں کو مزید بہتر بنایا۔ 2003 میں، میں نے مدنی شفاء خانہ کی بنیاد رکھی، جہاں ہم خواتین، بچوں، اور عام مریضوں کے لیے قابل اعتماد علاج فراہم کر رہے ہیں۔ میرا مقصد ہر مریض کو ذاتی توجہ، خلوص، اور سادہ مگر موثر علاج، اور مکمل رہنمائی کے ساتھ ایک صحت مند اور پرسرار زندگی گزارنے میں مدد دینا ہے۔",
+    "descriptionStyle": {
+      "fontSize": "text-lg",
+      "textColor": "text-primary-700",
+      "lineHeight": "leading-relaxed"
+    }
+  },
+  "stats": [
+    {
+      "label": "تجربے کے سال",
+      "value": "23+",
+      "labelStyle": { "textColor": "text-primary-600", "fontSize": "text-sm" },
+      "valueStyle": {
+        "fontSize": "text-3xl lg:text-4xl",
+        "fontWeight": "font-bold",
+        "textColor": "text-primary-900"
+      }
+    },
+    {
+      "label": "علاج شدہ مریض",
+      "value": "5,000+",
+      "labelStyle": { "textColor": "text-primary-600", "fontSize": "text-sm" },
+      "valueStyle": {
+        "fontSize": "text-3xl lg:text-4xl",
+        "fontWeight": "font-bold",
+        "textColor": "text-primary-900"
+      }
+    },
+    {
+      "label": "قائم کیا گیا",
+      "value": "2003",
+      "labelStyle": { "textColor": "text-primary-600", "fontSize": "text-sm" },
+      "valueStyle": {
+        "fontSize": "text-3xl lg:text-4xl",
+        "fontWeight": "font-bold",
+        "textColor": "text-primary-900"
+      }
+    }
+  ],
+  "story": {
+    "title": "میرا سفر",
+    "titleStyle": {
+      "fontSize": "text-3xl lg:text-4xl",
+      "fontWeight": "font-bold",
+      "textColor": "text-primary-900"
+    },
+    "paragraphs": [
+      "میرا نام مسز عبدالرحمن ہے۔ میں ایک خانگی معالج اور لیڈی حکیم ہوں، اور مجھے روایتی طب کے میدان میں 23 سال سے خدمت کرنے کا شرف حاصل ہے۔",
+      "میں نے مشرقی طب میں چار سال کا رسمی کورس مکمل کیا اور اپنے محترم والد، حکیم ارشاد الحق (رحمتہ اللہ) کی رہنمائی اور تجربہ کے تحت اپنی معلومات اور مہارتوں کو مزید بہتر بنایا۔",
+      "2003 میں، میں نے مدنی شفاء خانہ کی بنیاد رکھی، جہاں ہم خواتین، بچوں، اور عام مریضوں کے لیے قابل اعتماد علاج فراہم کر رہے ہیں۔",
+      "میرا مقصد ہر مریض کو ذاتی توجہ، خلوص، اور سادہ مگر موثر علاج، اور مکمل رہنمائی کے ساتھ ایک صحت مند اور پرسرار زندگی گزارنے میں مدد دینا ہے۔"
+    ],
+    "paragraphStyle": {
+      "fontSize": "text-base lg:text-lg",
+      "textColor": "text-primary-700",
+      "lineHeight": "leading-relaxed",
+      "marginBottom": "mb-6"
+    },
+    "features": [
+      "ہر مریض کو ذاتی توجہ",
+      "خلوص اور دیکھ بھال",
+      "سادہ اور موثر جڑی بوٹیوں کا علاج",
+      "صحت مند زندگی کے لیے مکمل رہنمائی"
+    ],
+    "featureStyle": {
+      "bgColor": "bg-primary-50",
+      "borderColor": "border-primary-200",
+      "textColor": "text-primary-700",
+      "padding": "p-4",
+      "borderRadius": "rounded-lg",
+      "icon": "check-circle"
+    }
+  },
+  "values": {
+    "title": "ہماری بنیادی اقدار",
+    "titleStyle": {
+      "fontSize": "text-3xl lg:text-4xl",
+      "fontWeight": "font-bold",
+      "textColor": "text-primary-900"
+    },
+    "description": "یہ اصول ہر وہ چیز جو ہم کرتے ہیں اس کی رہنمائی کرتے ہیں اور یہ طے کرتے ہیں کہ ہم اپنے گاہکوں کی کیسے خدمت کرتے ہیں۔",
+    "descriptionStyle": {
+      "fontSize": "text-lg",
+      "textColor": "text-primary-700"
+    },
+    "items": [
+      {
+        "title": "معیار پہلے",
+        "description": "ہم اپنی مصنوعات اور خدمات کے معیار پر کبھی سمجھوتہ نہیں کرتے۔",
+        "cardStyle": {
+          "bgColor": "bg-white",
+          "borderColor": "border-primary-200",
+          "boxShadow": "shadow-md",
+          "borderRadius": "rounded-xl",
+          "padding": "p-6",
+          "hoverEffect": "hover:shadow-lg hover:border-primary-300"
+        },
+        "titleStyle": {
+          "fontSize": "text-lg",
+          "fontWeight": "font-semibold",
+          "textColor": "text-primary-900"
+        },
+        "descriptionStyle": {
+          "fontSize": "text-base",
+          "textColor": "text-primary-700",
+          "marginTop": "mt-2"
+        }
+      },
+      {
+        "title": "گاہک کی دیکھ بھال",
+        "description": "آپ کی اطمینان ہماری اولین ترجیح ہے، ہمیشہ۔",
+        "cardStyle": {
+          "bgColor": "bg-white",
+          "borderColor": "border-primary-200",
+          "boxShadow": "shadow-md",
+          "borderRadius": "rounded-xl",
+          "padding": "p-6",
+          "hoverEffect": "hover:shadow-lg hover:border-primary-300"
+        },
+        "titleStyle": {
+          "fontSize": "text-lg",
+          "fontWeight": "font-semibold",
+          "textColor": "text-primary-900"
+        },
+        "descriptionStyle": {
+          "fontSize": "text-base",
+          "textColor": "text-primary-700",
+          "marginTop": "mt-2"
+        }
+      },
+      {
+        "title": "بہترین",
+        "description": "ہم ہر چیز میں بہترین بننے کی کوشش کرتے ہیں۔",
+        "cardStyle": {
+          "bgColor": "bg-white",
+          "borderColor": "border-primary-200",
+          "boxShadow": "shadow-md",
+          "borderRadius": "rounded-xl",
+          "padding": "p-6",
+          "hoverEffect": "hover:shadow-lg hover:border-primary-300"
+        },
+        "titleStyle": {
+          "fontSize": "text-lg",
+          "fontWeight": "font-semibold",
+          "textColor": "text-primary-900"
+        },
+        "descriptionStyle": {
+          "fontSize": "text-base",
+          "textColor": "text-primary-700",
+          "marginTop": "mt-2"
+        }
+      },
+      {
+        "title": "کمیونٹی",
+        "description": "ہم اپنی کمیونٹی کی خدمت اور حمایت کرنے کے لیے پرعزم ہیں۔",
+        "cardStyle": {
+          "bgColor": "bg-white",
+          "borderColor": "border-primary-200",
+          "boxShadow": "shadow-md",
+          "borderRadius": "rounded-xl",
+          "padding": "p-6",
+          "hoverEffect": "hover:shadow-lg hover:border-primary-300"
+        },
+        "titleStyle": {
+          "fontSize": "text-lg",
+          "fontWeight": "font-semibold",
+          "textColor": "text-primary-900"
+        },
+        "descriptionStyle": {
+          "fontSize": "text-base",
+          "textColor": "text-primary-700",
+          "marginTop": "mt-2"
+        }
+      }
+    ]
+  },
+  "timeline": {
+    "title": "ہمارا سفر",
+    "description": "اہم سنگ میل جنہوں نے مدنی شفا خانہ کو آج کی شکل میں تشکیل دیا۔",
+    "milestones": [
+      {
+        "year": "2001",
+        "event": "مدنی شفا خانہ کی بنیاد قدرتی جڑی بوٹیوں کے ذریعے شفا فراہم کرنے کے مشن کے ساتھ رکھی گئی"
+      },
+      {
+        "year": "2008",
+        "event": "5 شہروں تک توسیع اور معتبر معالجین کے ساتھ علاج کے مراکز کا قیام"
+      },
+      {
+        "year": "2015",
+        "event": "3,000 مطمئن مریضوں تک پہنچا اور خواتین کی صحت کا خصوصی پروگرام متعارف کرایا"
+      },
+      {
+        "year": "2020",
+        "event": "آن لائن مشاورت کا آغاز کیا اور جدید سہولیات کے ساتھ ملک بھر میں توسیع کی"
+      },
+      {
+        "year": "2026",
+        "event": "25 سال کی بہترین کارکردگی کا جشن منا رہے ہیں 5,000+ خوش مریضوں اور انعام کی تسلیم کے ساتھ"
+      }
+    ]
+  },
+  "team": {
+    "title": "🌿 ہماری شاخیں",
+    "description": "درد سے نزدیک ہمدردانہ جڑی بوٹیوں کی دیکھ بھال",
+    "members": [
+      {
+        "name": "مسز امجد",
+        "role": "بلال داوخانہ بی ڈبلیو پی",
+        "image": "/images/mrs.amad.jpeg"
+      },
+      {
+        "name": "حکیم ارشاد الحق",
+        "role": "سراجیہ داوخانہ بی ڈبلیو پی",
+        "image": "/images/haeem.jpeg"
+      },
+      {
+        "name": "مسز عبدالرحمن",
+        "role": "مدنی شفا خانہ ایس ڈی کے",
+        "image": "/images/mrs.rehman.jpeg"
+      }
+    ]
+  },
+  "cta": {
+    "title": "قدرتی شفا کے تجربے کے لیے تیار ہیں؟",
+    "titleStyle": {
+      "fontSize": "text-3xl lg:text-4xl",
+      "fontWeight": "font-bold",
+      "textColor": "text-white"
+    },
+    "description": "ہزاروں مطمئن مریضوں میں شامل ہوں جو مدنی شفا خانہ میں روایتی جڑی بوٹیوں کے علاج پر بھروسہ کرتے ہیں۔",
+    "descriptionStyle": {
+      "fontSize": "text-lg",
+      "textColor": "text-white opacity-90"
+    },
+    "sectionStyle": {
+      "bgColor": "bg-gradient-to-r from-green-700 to-green-800",
+      "padding": "py-16 px-8",
+      "borderRadius": "rounded-2xl",
+      "textAlign": "text-center"
+    },
+    "buttons": {
+      "primary": "خدمات دیکھیں",
+      "secondary": "ہم سے رابطہ کریں"
+    }
+  }
+}

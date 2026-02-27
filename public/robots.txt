@@ -1,3 +1,11 @@
-# https://www.robotstxt.org/robotstxt.html
+# *
 User-agent: *
-Disallow:
+Allow: /
+Disallow: /api/
+Disallow: /admin/
+
+# Host
+Host: https://Dr.Aqua.com
+
+# Sitemaps
+Sitemap: https://Dr.Aqua.com/sitemap.xml

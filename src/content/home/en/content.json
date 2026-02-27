@@ -1,0 +1,92 @@
+{
+  "hero": {
+    "badge": "23 Years of Trusted Service",
+    "title": "Madani Shifa Khana –",
+    "titleHighlight": "A Trusted Center for Family Herbal Treatment",
+    "description": "Safe and Reliable Treatment for Women, Children, and General Health Issues with our experienced lady herbal practitioner",
+    "primaryButton": "Contact on WhatsApp",
+    "secondaryButton": "Book an Appointment",
+    "stats": [
+      {
+        "value": "23+",
+        "label": "Years Experience"
+      },
+      {
+        "value": "5K+",
+        "label": "Happy Patients"
+      },
+      {
+        "value": "24/7",
+        "label": "Support"
+      }
+    ],
+    "floatingCard": {
+      "title": "Natural Healing",
+      "subtitle": "100% Herbal Treatment"
+    }
+  },
+  "featuredProducts": {
+    "badge": "Best Sellers",
+    "title": "Featured Water Filter Systems",
+    "description": "Discover our most popular water filtration solutions, trusted by thousands of customers worldwide.",
+    "viewAllButton": "View All Products"
+  },
+  "services": {
+    "badge": "🌿 SERVICES",
+    "title": "Comprehensive Healing & Wellness",
+    "description": "At Madani Shifa Khana, various physical, gynecological, male, and general health conditions are treated according to the principles of traditional medicine.",
+    "learnMore": "Learn More",
+    "items": [
+      {
+        "title": "Women's Health Issues",
+        "description": "Reliable treatment for leucorrhea, irregular periods, hormonal weakness, and other gynecological concerns to restore health and improve physical balance."
+      },
+      {
+        "title": "Infertility Treatment (Male & Female)",
+        "description": "Guidance and treatment for childlessness, reproductive weakness. By the grace of Allah, many cases have seen improvement and positive outcomes."
+      },
+      {
+        "title": "Special Guidance for Male Child Conception",
+        "description": "Based on physical condition and medical principles, specific recommendations are provided to support the conception of a healthy child."
+      },
+      {
+        "title": "Heart Conditions & Bypass Prevention",
+        "description": "For heart weakness, irregular heartbeat, and early signs of blockage, natural treatment methods are used to help improve the condition."
+      },
+      {
+        "title": "Tumors, Stones & Lumps",
+        "description": "Natural remedies and therapeutic measures are used in efforts to eliminate tumors, stones, and unwanted lumps in the body."
+      },
+      {
+        "title": "Kidney Disorders",
+        "description": "Treatment for kidney weakness, burning sensation, infections, and related issues. In some cases, improvement may help avoid dialysis."
+      },
+      {
+        "title": "Back Pain, Disc Gap & Knee Problems",
+        "description": "Gradual improvement targeted for chronic back pain, spinal disc gaps, knee pain, and knee joint gaps through beneficial treatments."
+      },
+      {
+        "title": "PCOS & Ovulation Issues in Women",
+        "description": "Hormonal imbalance, PCOS, and lack of egg formation in ovaries are addressed through natural treatment approaches."
+      },
+      {
+        "title": "Children's Health Issues",
+        "description": "Gentle and safe treatment for weakness, poor appetite, colds, digestive problems, and general health concerns in children."
+      },
+      {
+        "title": "Stomach, Liver & Digestive System",
+        "description": "Treatment for acidity, indigestion, constipation, liver weakness, and other digestive issues to restore physical strength."
+      },
+      {
+        "title": "General Physical Weakness",
+        "description": "Fatigue, low energy, weakness, and poor appetite are addressed to help restore overall vitality."
+      }
+    ]
+  },
+  "cta": {
+    "title": "Ready to Experience Natural Healing?",
+    "description": "Join thousands of satisfied patients who have benefited from our traditional herbal treatments. Madani Shifa Khana offers safe, effective, and time-tested remedies for your health needs.",
+    "primaryButton": "Schedule Consultation",
+    "secondaryButton": "Learn More"
+  }
+}
