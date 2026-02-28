@@ -2,24 +2,10 @@
   "socialLinks": [
     {
       "name": "Facebook",
-      "href": "https://facebook.com/draquashop",
+      "href": "https://www.facebook.com/share/1D6UGDVd8H/",
       "icon": "FaFacebook",
       "hoverColor": "blue",
       "bgColor": "bg-blue-600"
-    },
-    {
-      "name": "Instagram",
-      "href": "https://instagram.com/draquashop",
-      "icon": "FaInstagram",
-      "hoverColor": "pink",
-      "bgColor": "bg-pink-500"
-    },
-    {
-      "name": "YouTube",
-      "href": "https://youtube.com/@draquashop",
-      "icon": "FaYoutube",
-      "hoverColor": "red",
-      "bgColor": "bg-red-600"
     },
     {
       "name": "WhatsApp",
@@ -27,13 +13,6 @@
       "icon": "FaWhatsapp",
       "hoverColor": "green",
       "bgColor": "bg-green-500"
-    },
-    {
-      "name": "TikTok",
-      "href": "https://tiktok.com/@draquashop",
-      "icon": "FaTiktok",
-      "hoverColor": "black",
-      "bgColor": "bg-black"
     }
   ],
   "contact": {

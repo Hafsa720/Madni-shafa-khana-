@@ -3,14 +3,7 @@
 import Image from 'next/image';
 import Link from 'next/link';
 import { useEffect, useState } from 'react';
-import {
-  FaFacebook,
-  FaHeart,
-  FaInstagram,
-  FaTiktok,
-  FaWhatsapp,
-  FaYoutube,
-} from 'react-icons/fa';
+import { FaFacebook, FaHeart, FaWhatsapp } from 'react-icons/fa';
 
 import ArrowLink from '@/components/links/ArrowLink';
 import UnstyledLink from '@/components/links/UnstyledLink';
@@ -20,10 +13,7 @@ import { useLanguage } from '@/contexts/LanguageContext';
 
 const iconMap = {
   FaFacebook,
-  FaInstagram,
-  FaYoutube,
   FaWhatsapp,
-  FaTiktok,
 };
 
 const Footer = () => {

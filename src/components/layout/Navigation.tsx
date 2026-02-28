@@ -1,12 +1,11 @@
 'use client';
 
-import { Languages, Menu, ShoppingCart, X } from 'lucide-react';
+import { Languages, Menu, X } from 'lucide-react';
 import Image from 'next/image';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import * as React from 'react';
 
-import { useCart } from '@/components/cart-provider';
 import { Button } from '@/components/ui/button';
 import { useLanguage } from '@/contexts/LanguageContext';
 import { cn } from '@/lib/utils';
@@ -29,13 +28,10 @@ const navigationConfig = {
 export default function Navigation() {
   const [isOpen, setIsOpen] = React.useState(false);
   const pathname = usePathname();
-  const { getTotalItems } = useCart();
   const { language, setLanguage } = useLanguage();
-  const cartItemCount = getTotalItems();
 
   const navigation =
     navigationConfig[language as keyof typeof navigationConfig];
-  const cartText = language === 'en' ? 'Cart' : 'کارٹ';
 
   const toggleLanguage = () => {
     setLanguage(language === 'en' ? 'ur' : 'en');
@@ -98,22 +94,6 @@ export default function Navigation() {
                 {language === 'en' ? 'اردو' : 'EN'}
               </span>
             </Button>
-
-            <Link href='/cart'>
-              <Button
-                variant='outline'
-                size='sm'
-                className='relative border-aqua-300 text-aqua-600 hover:bg-aqua-50 hover:border-aqua-400 transition-all'
-              >
-                <ShoppingCart className='h-4 w-4' />
-                <span className='ml-2'>{cartText}</span>
-                {cartItemCount > 0 && (
-                  <span className='absolute -top-2 -right-2 bg-linear-to-r from-secondary-500 to-secondary-600 text-white text-xs font-bold rounded-full h-5 w-5 flex items-center justify-center shadow-md'>
-                    {cartItemCount}
-                  </span>
-                )}
-              </Button>
-            </Link>
           </div>
 
           <div className='flex items-center gap-2 md:hidden'>
@@ -129,20 +109,6 @@ export default function Navigation() {
                 {language === 'en' ? 'اردو' : 'EN'}
               </span>
             </Button>
-            <Link href='/cart'>
-              <Button
-                variant='outline'
-                size='sm'
-                className='relative border-aqua-300 text-aqua-600 hover:bg-aqua-50'
-              >
-                <ShoppingCart className='h-4 w-4' />
-                {cartItemCount > 0 && (
-                  <span className='absolute -top-2 -right-2 bg-linear-to-r from-secondary-500 to-secondary-600 text-white text-xs font-bold rounded-full h-5 w-5 flex items-center justify-center shadow-md'>
-                    {cartItemCount}
-                  </span>
-                )}
-              </Button>
-            </Link>
             <Button
               variant='ghost'
               size='sm'

@@ -11,11 +11,11 @@ const CookieClientWrapper: React.FC = () => {
 
   const title = isUrdu ? 'کوکی پالیسی' : 'Cookie Policy';
   const description = isUrdu
-    ? 'یہ کوکی پالیسی بتاتی ہے کہ Dr.Aqua ہماری ویب سائٹ پر کوکیز کیسے استعمال کرتی ہے۔'
-    : 'Learn about how Dr.Aqua uses cookies and similar technologies to enhance your browsing experience.';
+    ? 'یہ کوکی پالیسی بتاتی ہے کہ مدنی شفا خانہ ہماری ویب سائٹ پر کوکیز کیسے استعمال کرتی ہے۔'
+    : 'Learn about how Madani Shifa Khana uses cookies and similar technologies to enhance your herbal wellness browsing experience.';
   const subtitle = isUrdu
-    ? 'ہم آپ کے تجربے کو بہتر بنانے اور ذاتی نوعیت کی خدمات فراہم کرنے کے لیے کوکیز استعمال کرتے ہیں۔'
-    : 'We use cookies to improve your experience and provide personalized services.';
+    ? 'ہم آپ کے تجربے کو بہتر بنانے اور ذاتی نوعیت کی جڑی بوٹیوں کی خدمات فراہم کرنے کے لیے کوکیز استعمال کرتے ہیں۔'
+    : 'We use cookies to improve your experience and provide personalized herbal wellness services.';
 
   return (
     <LegalPage

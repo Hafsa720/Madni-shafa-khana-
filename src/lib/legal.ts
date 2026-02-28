@@ -48,7 +48,7 @@ export const LEGAL_DOCUMENTS: Record<LegalDocumentType, LegalDocumentInfo> = {
     type: 'cookie-policy',
     title: 'Cookie Policy',
     description:
-      'Learn about how Dr.Aqua uses cookies and similar technologies to enhance your browsing experience.',
+      'Learn about how Madani Shifa Khana uses cookies and similar technologies to enhance your herbal wellness browsing experience.',
     fileName: 'cookie-policy.md',
     slug: 'cookies',
   },
