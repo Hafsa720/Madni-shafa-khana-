@@ -32,7 +32,7 @@ export const LEGAL_DOCUMENTS: Record<LegalDocumentType, LegalDocumentInfo> = {
     type: 'terms-of-service',
     title: 'Terms of Service',
     description:
-      'These terms govern your use of our services. Please read them carefully before engaging with Dr.Aqua.',
+      'These terms govern your use of our services. Please read them carefully before engaging with Madani Shifa Khana.',
     fileName: 'terms-of-service.md',
     slug: 'terms',
   },

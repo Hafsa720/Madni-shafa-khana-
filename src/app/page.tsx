@@ -54,12 +54,17 @@ const iconMap: Record<string, any> = {
 };
 
 const serviceIcons = [
-  'Leaf', // Women's Health
-  'Sparkles', // Infertility
-  'Heart', // Heart Conditions
+  'Leaf', // Women's Health Issues
+  'Sparkles', // Infertility Treatment (Male & Female)
+  'CheckCircle', // Special Guidance for Male Child Conception
+  'Heart', // Heart Conditions & Bypass Prevention
+  'Shield', // Tumors, Stones & Lumps
   'Droplets', // Kidney Disorders
-  'Zap', // Pain Management
-  'Leaf', // Digestive
+  'Zap', // Back Pain, Disc Gap & Knee Problems
+  'TrendingUp', // PCOS & Ovulation Issues in Women
+  'Sun', // Children's Health Issues
+  'Leaf', // Stomach, Liver & Digestive System
+  'Clock', // General Physical Weakness
 ];
 
 export default function HomePage() {
@@ -227,20 +232,20 @@ export default function HomePage() {
                           {(service as any).price}
                         </div>
                       )}
-                      <Button
-                        asChild
-                        variant='outline'
-                        className='w-full border-primary-500 text-primary-500 hover:bg-primary-50'
-                      >
-                        <Link href='/services'>
-                          {content.services.learnMore}
-                        </Link>
-                      </Button>
                     </div>
                   </CardContent>
                 </Card>
               );
             })}
+          </div>
+          <div className='flex justify-center mt-12'>
+            <Button
+              asChild
+              size='lg'
+              className='bg-linear-to-r from-primary-600 to-primary-700 hover:from-primary-700 hover:to-primary-800 text-white px-8'
+            >
+              <Link href='/services'>View All Services</Link>
+            </Button>
           </div>
         </Container>
       </section>
